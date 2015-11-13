@@ -2,15 +2,21 @@ This page is a collection of ideas and notes for a guide for creating adventures
 
 KGAE is designed around small amount of game world object types and user interface interactions with them. What happens from these interface interactions with the objects is definable by the adventure designer. The designer can define what happens in each such _interaction_ with a number of _interaction commands_. Each interaction can include several commands.
 
-The game world includes:
+### Game world objects
+
+The game world includes the following objects:
 * **rooms** - each "room" is one view of the game world
 * **furniture** - things in a room that the user can interact with
 * **items** - things that the player character carries in inventory from room to room , that the user can interact with
 * **player character** - there's an animatable picture of the player character in the lower right corner, next to the inventory. It's not interactable (yet), but the monologue command can display text in a speech bubble next to it.
 
+### User interactions (what is a good, unambiguous word for this?)
+
 The interface interactions are:
 * **clicking** on furniture or items
 * **dragging an item** on furniture or items
+
+### Interaction commands
 
 The interaction commands are:
 * **monologue** - makes the player character say things.
@@ -26,4 +32,40 @@ The interaction commands are:
 * **set_speak_animation** - change the default animation for monologues
 * **npc_monologue** - make a furniture say something (text in a speech bubble)
 
-Examples of things you can do with combinations of interaction commands:
+### Examples
+
+Examples of things you can do with combinations of interaction commands. There aren't any hard-coded furniture types (such as doors, containers, specific puzzle parts..) so here are examples of how to implement some of them. Also included are some design practices that have appared to be useful.
+
+#### Door
+
+A _click_ on furniture locked_door results in the following interaction commands:
+
+* monologue: (key to text, something like "Ah! But it is locked!"
+
+A _drag_ of item key to furniture locked_door results in the following interaction commands:
+
+* remove_object: locked_door
+* add_object: closed_door
+* monologue: (key to text with something like "Ah! The door is thus unlocked!"
+
+A _click_ on furniture closed_door results in the following interaction commands:
+
+* remove_object: closed_door
+* add_object: open_door
+* monologue: (key to text with something like "Ah! The door opened!"
+
+A _click_ on furniture open_door results in the following interaction commands:
+
+* do_transition: some_other_room
+* monologue with timeout: (key to text with something like "Ah! I have arrived to this and that room! There seems to be this and that interesting thing here!")
+
+Of course, in an actual game it is much nicer for the player is some or all of these steps are consolidated, but the above goes as an example.
+
+#### Room arrival message
+
+It may be a good idea for the character to say something after each transition. This allows you to give some hints to the player when they arrive to a new place, or progress the story. The trigger for this message is put in the interaction that included the do_transition command to the new room. You can use monologue with a timeout attribute for this. The example was already in the Door example above:
+
+A _click_ on furniture open_door results in the following interaction commands:
+
+* do_transition: some_other_room
+* monologue with timeout: (key to text with something like "Ah! I have arrived to this and that room! There seems to be this and that interesting thing here!")
