@@ -3,3 +3,5 @@ Welcome to the kiigame wiki!
 KiiGame development uses [semantic versioning](http://semver.org/) and [Git Flow development model](http://nvie.com/posts/a-successful-git-branching-model/).
 
 [Limitations of HTML 5 implementation on different platforms browsers](https://github.com/evktalo/kiigame/wiki/Limitations-of-HTML-5-implementation-on-different-platforms-browsers)
+
+[Adventure creation guide (sketch/ideas)](https://github.com/evktalo/kiigame/wiki/Sketch-for-adventure-creation-guide)
