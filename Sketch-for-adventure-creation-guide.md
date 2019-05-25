@@ -40,19 +40,19 @@ Examples of things you can do with combinations of interaction commands. There a
 
 A _click_ on furniture locked_door results in the following interaction commands:
 
-* monologue: (key to text, something like "Ah! But it is locked!"
+* monologue: (key to text, something like "Ah! But it is locked!")
 
 A _drag_ of item key to furniture locked_door results in the following interaction commands:
 
 * remove_object: locked_door
 * add_object: closed_door
-* monologue: (key to text with something like "Ah! The door is thus unlocked!"
+* monologue: (key to text with something like "Ah! The door is thus unlocked!")
 
 A _click_ on furniture closed_door results in the following interaction commands:
 
 * remove_object: closed_door
 * add_object: open_door
-* monologue: (key to text with something like "Ah! The door opened!"
+* monologue: (key to text with something like "Ah! The door opened!")
 
 A _click_ on furniture open_door results in the following interaction commands:
 
