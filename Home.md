@@ -6,4 +6,4 @@ KiiGame development uses [semantic versioning](http://semver.org/) and [Git Flow
 
 [Adventure creation guide](https://github.com/evktalo/kiigame/wiki/Adventure-creation-guide)
 
-[0.4 milestone document|(https://github.com/evktalo/kiigame/wiki/Milestone-0-4)
+[0.4 milestone document](https://github.com/evktalo/kiigame/wiki/Milestone-0-4)
