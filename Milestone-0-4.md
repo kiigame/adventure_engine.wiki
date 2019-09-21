@@ -13,3 +13,6 @@ High priorities include:
 Low priorities include:
 - refactoring sequence data away from images.json into sequences.json
 - refactoring all the Lätkäzombit-specific code away from engine itself (including rewards and secrets)
+- Take advantage of CI possiblities in Github:
+-- builds (with dependencies)
+-- running unit tests
