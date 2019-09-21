@@ -4,4 +4,6 @@ KiiGame development uses [semantic versioning](http://semver.org/) and [Git Flow
 
 [Limitations of HTML 5 implementation on different platforms browsers](https://github.com/evktalo/kiigame/wiki/Limitations-of-HTML-5-implementation-on-different-platforms-browsers)
 
-[Adventure creation guide (sketch/ideas)](https://github.com/evktalo/kiigame/wiki/Sketch-for-adventure-creation-guide)
+[Adventure creation guide](https://github.com/evktalo/kiigame/wiki/Adventure-creation-guide)
+
+[0.4 milestone document|(https://github.com/evktalo/kiigame/wiki/Milestone-0-4)
