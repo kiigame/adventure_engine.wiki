@@ -14,5 +14,6 @@ Low priorities include:
 - refactoring sequence data away from images.json into sequences.json
 - refactoring all the Lätkäzombit-specific code away from engine itself (including rewards and secrets)
 - Take advantage of CI possiblities in Github:
--- builds (with dependencies)
--- running unit tests
+  - builds (with dependencies)
+  - running unit tests
+- Publish game engine as an npm package (so that the editor can declare it as a dependency with npm)
