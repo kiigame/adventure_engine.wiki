@@ -7,13 +7,14 @@ Some likely user stories that need to be supported:
 - we want to be able to load a room on its own to the editor, to start "the game" in the editor from any room, from its initial state
 
 High priorities include:
-- providing architecture which allows the editor to introduce importing game data from the user
-- refactoring of room data away form images.json (into a new rooms.json)
+- providing architecture which allows the editor to introduce importing game data from the user #115
+- refactoring of room data away form images.json (into a new rooms.json) #112
 
-Low priorities include:
-- refactoring sequence data away from images.json into sequences.json
-- refactoring all the Lätkäzombit-specific code away from engine itself (including rewards and secrets)
-- Take advantage of CI possiblities in Github:
+Low priorities include (these can be pushed to a later milestone):
+- refactoring sequence data away from images.json into sequences.json #113
+- refactoring all the Lätkäzombit-specific code away from engine itself (including rewards and secrets) #83
+- Take advantage of CI possiblities in Github #111
   - builds (with dependencies)
   - running unit tests
-- Publish game engine as an npm package (so that the editor can declare it as a dependency with npm)
+- Publish game engine as an npm package (so that the editor can declare it as a dependency with npm) #114
+- Refactor inventory items out of images.json #119
