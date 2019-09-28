@@ -17,5 +17,5 @@ Some likely user stories that need to be supported:
   - builds (with dependencies)
   - running unit tests
 - [ ] Publish game engine as an npm package (so that the editor can declare it as a dependency with npm) [#114](/evktalo/kiigame/issues/114)
-- [ ] Refactor inventory items out of images.json [#119](/evktalo/kiigame/issues/119)
-- [ ] Refactor character animation frame definition away from images.json [#120](/evktalo/kiigame/issues/120)
+- [x] Refactor inventory items out of images.json [#119](/evktalo/kiigame/issues/119)
+- [x] Refactor character animation frame definition away from images.json [#120](/evktalo/kiigame/issues/120)
