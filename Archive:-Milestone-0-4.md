@@ -1,3 +1,5 @@
+Note: This document is out of date; 0.4 milestone has been released. It is kept for archival purposes.
+
 Documentation for 0.4 milestone
 
 This version aims to support development of new, browser-based editor for KiiGame adventures.  Major aim is refactoring the code (probably into a class-based architecture) which would allow  certain parts of code to be changeable, so that the editor can use the engine as a dependency.
