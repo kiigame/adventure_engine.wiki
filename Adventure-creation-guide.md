@@ -24,7 +24,6 @@ The interaction commands are:
 * **inventory_remove** - remove an item from the inventory
 * **remove_object** - remove a furniture from a room
 * **add_object** - add a furniture to a room
-* **play_ending** - play an ending
 * **do_transition** - move to a different room
 * **play_character_animation** - play a character animation
 * **play_sequence** - play a cutscene (timed slides)
@@ -69,3 +68,11 @@ A _click_ on furniture open_door results in the following interaction commands:
 
 * do_transition: some_other_room
 * monologue with timeout: (key to text with something like "Ah! I have arrived to this and that room! There seems to be this and that interesting thing here!")
+
+#### Endings
+
+There's no specific functionality for endings as such. The final puzzle could trigger an ending using a desired combination of interaction commands. For example, this could be a final cutscene, removal of all inventory items and a final room with a suitable background graphic including a congratulatory message.
+
+* play_sequence: outro
+* inventory_remove: Remove those inventory items that might be there at the end of the game
+* do_transition: the_final_room
